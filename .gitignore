@@ -1,0 +1,20 @@
+.env
+.env.local
+credentials/
+*.pem
+*.key
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.python-version
+
+# Stray pip-install artifacts (don't commit these)
+Lib/
+Scripts/
+*.exe
+
+.DS_Store
+.vscode/
+.idea/
